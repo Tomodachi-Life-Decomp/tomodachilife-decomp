@@ -1,1 +1,1 @@
-# tomodachilife-decomp-na
+# tomodachilife-decomp-ntsc
